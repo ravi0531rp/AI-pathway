@@ -4,7 +4,8 @@
 * [Muon Optimizer](https://www.youtube.com/watch?v=bO5nvE289ec)
 * [Most Important Layer in NNs](https://www.youtube.com/watch?v=JHl_gwVoh-k)
 * [AI's most important function](https://www.youtube.com/watch?v=JRaPNrpsQ9s&t=540s&pp=0gcJCTkLAYcqIYzv)
-
+* [Fixing Softmax](https://www.youtube.com/watch?v=dYxEmKbZfr4&pp=0gcJCfMIAYcqIYzv)
+* [Optimized k means](https://www.youtube.com/watch?v=AGehkbQrBpY)
 
 ### LLMs Fundamentals
 * [Attention Residuals](https://www.youtube.com/watch?v=LSHTkbnmzy4)
@@ -15,7 +16,6 @@
 * [Engram - Scalable Memory for LLMs](https://www.youtube.com/watch?v=87Q8nf1XHKA)
 * [Deepseek v4 Secret](https://www.youtube.com/watch?v=87Q8nf1XHKA&t=4s)
 * [Why AI does not read words](https://www.youtube.com/watch?v=XmsgfvBqLXA)
-* [Fixing broken Softmax](https://www.youtube.com/watch?v=dYxEmKbZfr4)
 
 ### LLM Innovations
 * [LoRA](https://www.youtube.com/watch?v=U80tjcThl9Q&t=2s)
@@ -29,11 +29,15 @@
 * [AI Hidden Reasoning](https://www.youtube.com/watch?v=P1v1-2CCKD0)
 * [DeepSeek Splits Transformers into two](https://www.youtube.com/watch?v=qkngB1Q46CY)
 * [AI Editing its own memory](https://www.youtube.com/watch?v=aYGN4yDYDvk&pp=0gcJCTcMAYcqIYzv)
+* [4 bit LLMs](https://www.youtube.com/watch?v=6dWrBoPBfbc)
+* [Looped Transformers](https://www.youtube.com/watch?v=ZRtNxKWro5Y)
+* [Vision Transformers learn to glance](https://www.youtube.com/watch?v=Txwa0DNwqS4)
+* [Ai builds 3d model from photo](https://www.youtube.com/watch?v=Ruu78_XjEm4)
 
 ## Practicals
 * [1000s of GPUs working together for Training](https://www.youtube.com/watch?v=SlNxNpaNPdA)
 * [ZeRO and FSDP](https://www.youtube.com/watch?v=nx5yfCa4W98)
 * [LLM serving](https://www.youtube.com/watch?v=T4SRu-trimA)
-* [Editing NN weights with LLMs](https://www.youtube.com/watch?v=r8sZgPx4jYA)
 * [Quantization : How NNs survive fewer bits](https://www.youtube.com/watch?v=VZfuShX693Q)
+* [5d Paralellism](https://www.youtube.com/watch?v=SlNxNpaNPdA)
 
